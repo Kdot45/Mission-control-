@@ -1,4 +1,4 @@
-```typescript
+
 export type AgentRole = 'architect' | 'implementer' | 'validator';
 
 export type AgentState = 'idle' | 'working' | 'waiting' | 'error';
@@ -39,5 +39,3 @@ activeCycle: number;
 elapsedSeconds: number;
 totalDurationSeconds: number;
 isRunning: boolean;
-}
-```
